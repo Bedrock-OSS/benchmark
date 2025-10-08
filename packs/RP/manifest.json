@@ -1,0 +1,39 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "Benchmark RP",
+        "description": "By Bedrock OSS",
+        "uuid": "02625807-92f2-4938-94e7-c765ab9c0988",
+        "version": [
+            1,
+            0,
+            0
+        ],
+        "min_engine_version": [
+            1,
+            21,
+            110
+        ]
+    },
+    "modules": [
+        {
+            "type": "resources",
+            "uuid": "798f7208-ab01-4572-b908-70681d6deac0",
+            "version": [
+                1,
+                0,
+                0
+            ]
+        }
+    ],
+    "dependencies": [
+        {
+            "uuid": "41a41a1e-fca8-4d10-92ea-59dc3d230881",
+            "version": [
+                1,
+                0,
+                0
+            ]
+        }
+    ]
+}

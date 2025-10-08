@@ -1,0 +1,39 @@
+{
+    "format_version": 2,
+    "header": {
+        "name": "Benchmark BP",
+        "description": "By Bedrock OSS",
+        "uuid": "41a41a1e-fca8-4d10-92ea-59dc3d230881",
+        "version": [
+            1,
+            0,
+            0
+        ],
+        "min_engine_version": [
+            1,
+            21,
+            110
+        ]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "b9a4296b-fe7d-45a7-a234-bf15904757e9",
+            "version": [
+                1,
+                0,
+                0
+            ]
+        }
+    ],
+    "dependencies": [
+        {
+            "uuid": "02625807-92f2-4938-94e7-c765ab9c0988",
+            "version": [
+                1,
+                0,
+                0
+            ]
+        }
+    ]
+}
